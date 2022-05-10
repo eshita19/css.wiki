@@ -30,4 +30,5 @@ All the styles in a page will "cascade" into a new "virtual" style sheet by the 
 ## CSS Color
 * Text color: `<h1 style="color:Tomato;">Hello World</h1>`
 * Background color: `<p style="background-color:Tomato;">Lorem ipsum...</p>`
+* Border color: `<h1 style="border:2px solid Tomato;">Hello World</h1>`
 
