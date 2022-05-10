@@ -63,5 +63,7 @@ p {
 - `padding: 25px` : Adds top, left, right and bottom padding of 25px.
 
 ## height, width, max-height, max-width
-- The max-height/width property in CSS is used to set the maximum height of a specified element. max-height/width overrides height, but min-height/width always overrides max-height/width
+- The max-height/width property in CSS is used to set the maximum height of a specified element. max-height/width overrides height, but min-height/width always overrides max-height/width.
+- The CSS min-height/min-width property is used to prevent the CSS height/width from becoming smaller than the value specified in the CSS min-height/width property.
+- The css max-height/max-width property is used to prevent the CSS height/width from becoming larger than the value specified in the CSS max-height/width property.
 
