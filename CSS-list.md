@@ -22,3 +22,19 @@ p {
   color: red;
 }
 ```
+
+4. Combination selector:
+```
+p.center {
+  text-align: center;
+  color: red;
+}
+```
+
+5. Universal selector:
+```
+* {
+  text-align: center;
+  color: blue;
+}
+```
