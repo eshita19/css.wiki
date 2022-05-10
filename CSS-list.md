@@ -46,7 +46,7 @@ All the styles in a page will "cascade" into a new "virtual" style sheet by the 
 * Rounded border: `border-radius: 5px;`
 
 ## CSS Box model
-* The width and height properties include the content, padding, and border, but do not include the margin.
+* The actual width/height of an element = Width of the element + Padding + border  
 <img width="995" alt="Screenshot 2022-05-10 at 7 46 33 PM" src="https://user-images.githubusercontent.com/33754197/167650277-9f7a2652-bbbe-4f07-8c63-6afff357aa60.png">
 
 ### Margin
@@ -57,4 +57,11 @@ p {
 }
 ```
 - `margin:auto`: You can set the margin property to auto to horizontally center the element within its container.
+- `margin:inherit`: Inherit margin from parent.
+
+### Padding
+- `padding: 25px` : Adds top, left, right and bottom padding of 25px.
+
+## height, width, max-height, max-width
+- The max-height property in CSS is used to set the maximum height of a specified element. max-height overrides height, but min-height always overrides max-height
 
