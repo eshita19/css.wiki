@@ -1,2 +1,29 @@
-### CSS selectors
+## CSS selectors
 <img width="967" alt="Screenshot 2022-05-10 at 4 29 23 PM" src="https://user-images.githubusercontent.com/33754197/167613877-00186976-d98c-441d-b311-a0054ca28c93.png">
+
+## Different ways of adding style
+1. External css : 
+```
+<head>
+<link rel="stylesheet" href="mystyle.css">
+</head>
+```
+2. Internal style:
+```
+<head>
+<style>
+body {
+  background-color: linen;
+}
+</style>
+</head>
+```
+3. Inline css
+```
+<p style="color:red;">This is a paragraph.</p>
+```
+All the styles in a page will "cascade" into a new "virtual" style sheet by the following rules, where number one has the highest priority:
+
+Inline style (inside an HTML element)
+External and internal style sheets (in the head section)
+Browser default
