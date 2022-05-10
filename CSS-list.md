@@ -42,4 +42,6 @@ All the styles in a page will "cascade" into a new "virtual" style sheet by the 
 * Define kind of border to display: `p.dotted {border-style: dotted;}`
 * Width of border: `border-width: 5px;`
 * Color of border: `border-color: red;`
+* shorthand property: `border: 5px solid red;`
+* Rounded border: `border-radius: 5px;`
 
