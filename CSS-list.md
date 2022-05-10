@@ -38,3 +38,8 @@ All the styles in a page will "cascade" into a new "virtual" style sheet by the 
 * Position of background image: `background-position:right top`
 * The background image should scroll or be fixed (will not scroll with the rest of the page): `background-attachment: fixed;`
 
+## Borders
+* Define kind of border to display: `p.dotted {border-style: dotted;}`
+* Width of border: `border-width: 5px;`
+* Color of border: `border-color: red;`
+
