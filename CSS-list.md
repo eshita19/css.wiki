@@ -67,3 +67,12 @@ p {
 - The CSS min-height/min-width property is used to prevent the CSS height/width from becoming smaller than the value specified in the CSS min-height/width property.
 - The css max-height/max-width property is used to prevent the CSS height/width from becoming larger than the value specified in the CSS max-height/width property.
 
+## Outline
+- An outline is a line that is drawn around elements, OUTSIDE the borders, to make the element "stand out".
+
+## Text
+- `text-align` : Set the horizontal alignment of a text (center, left, right, justify)
+- `text-decoration: underline red double 5px`: Set the text decoration properties.
+- `text-transform: uppercase/lowecase/capitalize' : Change casing of text.
+
+
