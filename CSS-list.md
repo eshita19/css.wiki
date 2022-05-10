@@ -51,7 +51,7 @@ All the styles in a page will "cascade" into a new "virtual" style sheet by the 
 
 ### Margin
 - The CSS margin properties are used to create space around elements, outside of any defined borders.
-- ```
+```
 p {
   margin: 25px;
 }
