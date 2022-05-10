@@ -32,3 +32,9 @@ All the styles in a page will "cascade" into a new "virtual" style sheet by the 
 * Background color: `<p style="background-color:Tomato;">Lorem ipsum...</p>`
 * Border color: `<h1 style="border:2px solid Tomato;">Hello World</h1>`
 
+## Background
+* Set a background image: `background-image: url("paper.gif");`
+* Repeat the background image: `background-repeat: repeat-x;`
+* Position of background image: `background-position:right top`
+* The background image should scroll or be fixed (will not scroll with the rest of the page): `background-attachment: fixed;`
+
