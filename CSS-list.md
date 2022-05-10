@@ -45,3 +45,8 @@ All the styles in a page will "cascade" into a new "virtual" style sheet by the 
 * shorthand property: `border: 5px solid red;`
 * Rounded border: `border-radius: 5px;`
 
+## CSS Box model
+* The width and height properties include the content, padding, and border, but do not include the margin.
+<img width="995" alt="Screenshot 2022-05-10 at 7 46 33 PM" src="https://user-images.githubusercontent.com/33754197/167650277-9f7a2652-bbbe-4f07-8c63-6afff357aa60.png">
+
+
